@@ -1,6 +1,6 @@
 # Dashboard de Acidentes de Trânsito — Espírito Santo
 
-Dashboard interativo de análise estatística de acidentes de trânsito no Espírito Santo entre 2020 e 2025, desenvolvido como Projeto Integrador do curso de Ciência da Computação.
+Dashboard interativo de análise estatística de acidentes de trânsito no Espírito Santo entre 2020 e 2025, desenvolvido como Projeto Integrador dos cursos de Ciência da Computação e Sistemas de Informação.
 
 ## Sobre o projeto
 
